@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/dnstxtjwt instead.
 module github.com/xmidt-org/dnstxtjwt
 
 go 1.25.0
